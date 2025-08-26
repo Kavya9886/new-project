@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Save. Secure. Invest. (SSI)</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      text-align: center;
+      background-color: #fff;
+      color: #333;
+    }
+
+    h1 {
+      color: #66cc80;
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+    /* Blue Radio List Styling */
+.blue-radio-list {
+  list-style: none; /* remove default bullets */
+  padding-left: 0;
+}
+
+.blue-radio-list li {
+  position: relative;
+  padding-left: 25px;
+  margin: 10px 0;
+}
+
+.blue-radio-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #161717; /* Blue border */
+  background-color: #007bff;  /* Blue fill */
+}
+
+
+    /* Tabs container */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+   
+
+    .tab {
+      padding: 10px 20px;
+      cursor: pointer;
+      font-weight: bold;
+      border: 1px solid #ddd;
+      border-bottom: none;
+      background: #f9f9f9;
+      transition: 0.3s;
+    }
+
+    .tab:not(:last-child) {
+      border-right: none;
+    }
+
+    .tab:hover {
+      background-color: #f0f0f0;
+    }
+
+    .tab.active {
+      color: #66cc80;
+      border-top: 2px solid #66cc80;
+      background: #fff;
+    }
+
+    /* Content box */
+    .tab-content {
+      border: 1px solid #ddd;
+      padding: 20px;
+      text-align: left;
+      max-width: 800px;
+      margin: auto;
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .tab-content ul {
+      margin: 15px 0;
+      padding-left: 20px;
+    }
+
+    .tab-content ul li {
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Save. Secure. Invest. (SSI)</h1>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <div class="tab active" data-tab="save">  <i class="fa-solid fa-leaf"></i>SAVE – The Foundation of Financial Independence</div>
+    <div class="tab" data-tab="secure"><i class="fa-solid fa-shield-halved"></i>SECURE – Protect What You Build</div>
+    <div class="tab" data-tab="invest"><i class="fa-solid fa-sack-dollar"></i>INVEST – Multiply Your Wealth</div>
+  </div>
+
+  <!-- Tab Contents -->
+  <div id="save" class="tab-content active">
+    <p>The first step to wealth is disciplined savings. We help individuals and families inculcate consistent saving habits, guiding them to:
+
+<ul class="blue-radio-list"><li>SIP in Mutual Funds – Regular, goal-based investing in top-performing mutual funds.</li>
+<li>Stock SIPs & Index ETFs – For those interested in equity exposure with long-term potential.</li>
+<li>NPS (National Pension Scheme) – Tax-efficient retirement planning with stable returns.</li>
+<li>Sovereign Gold Bonds (SGBs) – Secure, inflation-beating gold investments without physical storage.</li>
+<li>Government Bonds & Small Savings Schemes – Ideal for conservative investors seeking safety with returns.</li></ul><br>
+Our SAVE strategy encourages clients to “Pay Yourself First”, laying the groundwork for financial discipline and corpus building.</p>
+  </div>
+
+  <div id="secure" class="tab-content">
+    <p>Wealth without protection is fragile. Financial security comes from insuring what matters most: life, health, and livelihood. Our insurance offerings include:
+<ul class="blue-radio-list">
+<li>Life Insurance – Term plans and endowment products for income protection and legacy planning.</li>
+<li>Health & Mediclaim Insurance – Safeguarding families from rising medical costs.</li>
+<li>Motor & Vehicle Insurance – Mandatory protection and comprehensive vehicle coverage.</li>
+<li>Business & Travel Insurance – Risk coverage for entrepreneurs and frequent travelers.</li></ul><br>
+By integrating risk management into every financial plan, we ensure that our clients remain on track even when life takes unexpected turns.</p>
+  </div>
+
+  <div id="invest" class="tab-content">
+    <p>Once savings and security are in place, it’s time to make money work for you. Rameti offers personalized investment solutions that focus on:</p>
+    <ul class="blue-radio-list">
+      <li>Equity & Derivatives Advisory – Expert-led guidance in direct stock and options trading for growth and hedging.</li>
+      <li>Model Portfolio Services – Professionally curated investment baskets based on risk and goal profiles.</li>
+      <li>Mutual Fund Recommendations – Tailored fund selection to match client objectives.</li>
+    </ul><br>
+    <p>Hybrid Investment Products – Combining fixed income and equity for balanced growth.</p>
+  </div>
+
+  <script>
+    // Tab switching logic
+    const tabs = document.querySelectorAll(".tab");
+    const contents = document.querySelectorAll(".tab-content");
+
+    tabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        // Remove active class from all
+        tabs.forEach(t => t.classList.remove("active"));
+        contents.forEach(c => c.classList.remove("active"));
+
+        // Add active to clicked tab & content
+        tab.classList.add("active");
+        document.getElementById(tab.dataset.tab).classList.add("active");
+      });
+    });
+  </script>
+
+</body>
+</html>
